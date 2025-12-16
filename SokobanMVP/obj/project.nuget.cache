@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "kVlmFgqeFsChbiMRnEMLi+agCs0tPqPOwbLYsUIDmxCTxJNQV9GyRjg32Xvu4UzxZADqdots9duPTAIedOB9yA==",
+  "success": true,
+  "projectFilePath": "D:\\Work\\Контур\\Sokoban\\SokobanMVP\\SokobanMVP.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MTV\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.1\\microsoft.win32.systemevents.10.0.1.nupkg.sha512",
+    "C:\\Users\\MTV\\.nuget\\packages\\monogame.framework.desktopgl\\3.8.1.303\\monogame.framework.desktopgl.3.8.1.303.nupkg.sha512",
+    "C:\\Users\\MTV\\.nuget\\packages\\system.drawing.common\\10.0.1\\system.drawing.common.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
